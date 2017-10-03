@@ -1,3 +1,8 @@
+#MAIN GUI for Drill 66
+#Author: Becky Blue
+#Py 3.6.1
+#Master Window
+
 from tkinter import *
 from tkinter import messagebox
 import tkinter as ttk
